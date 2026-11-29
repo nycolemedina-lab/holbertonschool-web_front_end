@@ -561,5 +561,5 @@ ul.row {
 }
 
 .social-link > svg {
-  fill: var(--tex-color);
+  fill: var(--text-color);
 }
